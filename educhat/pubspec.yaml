@@ -1,0 +1,33 @@
+name: educhat
+description: A messaging app for RA evaluation.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+    # RA1: Architecture Pattern (MVVM Support)
+  provider: ^6.0.5
+  permission_handler: ^12.0.1
+  
+  # RA1: UI Components
+  cupertino_icons: ^1.0.2
+  
+  # RA2: Natural Interface (Voice)
+  speech_to_text: ^6.6.1
+
+  
+  # RA5: Reports & Charts
+  fl_chart: ^0.63.0
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
